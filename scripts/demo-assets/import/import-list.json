@@ -1,0 +1,546 @@
+{
+  "version": 1,
+  "note": "Danh sách nhập hàng loạt của Nexus Copyright. Cột `file` là tên file trong thư mục files/.",
+  "items": [
+    {
+      "file": "sach-01-nhap-mon-python-phan-tich-du-lieu.md",
+      "title": "Nhập môn Python cho phân tích dữ liệu",
+      "category": "Sách & Văn bản",
+      "description": "Tài liệu 4 phần cho người mới: cài môi trường, đọc dữ liệu bằng pandas, làm sạch và trực quan hóa.",
+      "price": "0.03",
+      "transferPrice": "1.2",
+      "royalty": 10
+    },
+    {
+      "file": "sach-02-cam-nang-git-cho-nhom.md",
+      "title": "Cẩm nang Git cho nhóm phát triển",
+      "category": "Sách & Văn bản",
+      "description": "Quy ước nhánh, cách viết commit, quy trình review và xử lý xung đột cho nhóm 3–10 người.",
+      "price": "0.02",
+      "transferPrice": "0.9",
+      "royalty": 10
+    },
+    {
+      "file": "sach-03-so-tay-an-toan-thong-tin.md",
+      "title": "Sổ tay an toàn thông tin cho sinh viên",
+      "category": "Sách & Văn bản",
+      "description": "Mười thói quen bảo vệ tài khoản, thiết bị và dữ liệu cá nhân, viết ngắn gọn, áp dụng được ngay.",
+      "price": "0.015",
+      "transferPrice": "",
+      "royalty": 10
+    },
+    {
+      "file": "sach-04-huong-dan-viet-bao-cao-khoa-hoc.md",
+      "title": "Hướng dẫn viết báo cáo khoa học",
+      "category": "Sách & Văn bản",
+      "description": "Cấu trúc IMRaD, cách viết tóm tắt, trình bày bảng biểu và trích dẫn tài liệu tham khảo.",
+      "price": "0.02",
+      "transferPrice": "0.8",
+      "royalty": 10
+    },
+    {
+      "file": "sach-05-tap-tho-mua-nuoc-noi.txt",
+      "title": "Tập thơ “Mùa nước nổi”",
+      "category": "Sách & Văn bản",
+      "description": "Năm bài thơ ngắn về miền Tây mùa lũ: con nước, bông điên điển, chiếc xuồng và bữa cơm chiều.",
+      "price": "0.01",
+      "transferPrice": "0.5",
+      "royalty": 15
+    },
+    {
+      "file": "sach-06-truyen-ngan-chuyen-xe-cuoi-ngay.txt",
+      "title": "Truyện ngắn “Chuyến xe cuối ngày”",
+      "category": "Sách & Văn bản",
+      "description": "Truyện ngắn về người lái xe buýt tuyến ngoại thành và vị khách quen đi chuyến cuối mỗi tối.",
+      "price": "0.01",
+      "transferPrice": "0.4",
+      "royalty": 15
+    },
+    {
+      "file": "sach-07-giao-trinh-sql-can-ban.md",
+      "title": "Giáo trình SQL căn bản",
+      "category": "Sách & Văn bản",
+      "description": "Từ SELECT đầu tiên đến JOIN, GROUP BY và chỉ mục, kèm ví dụ trên cơ sở dữ liệu bán hàng.",
+      "price": "0.025",
+      "transferPrice": "1",
+      "royalty": 10
+    },
+    {
+      "file": "sach-08-cam-nang-khoi-nghiep-tinh-gon.md",
+      "title": "Cẩm nang khởi nghiệp tinh gọn",
+      "category": "Sách & Văn bản",
+      "description": "Vòng lặp xây dựng – đo lường – học hỏi, sản phẩm khả dụng tối thiểu và cách phỏng vấn khách hàng.",
+      "price": "0.03",
+      "transferPrice": "1.5",
+      "royalty": 10
+    },
+    {
+      "file": "sach-09-ghi-chep-kien-truc-microservices.md",
+      "title": "Ghi chép kiến trúc microservices",
+      "category": "Sách & Văn bản",
+      "description": "Khi nào nên tách dịch vụ, giao tiếp đồng bộ và bất đồng bộ, dữ liệu phân tán và quan sát hệ thống.",
+      "price": "0.035",
+      "transferPrice": "1.8",
+      "royalty": 10
+    },
+    {
+      "file": "sach-10-tu-dien-thuat-ngu-blockchain.md",
+      "title": "Từ điển thuật ngữ blockchain Việt – Anh",
+      "category": "Sách & Văn bản",
+      "description": "Giải thích ngắn gọn hơn 20 thuật ngữ blockchain thường gặp, kèm tên tiếng Anh tương ứng.",
+      "price": "0.015",
+      "transferPrice": "0.6",
+      "royalty": 10
+    },
+    {
+      "file": "nhac-01-ca-phe-sang.mp3",
+      "title": "Nhạc nền lo-fi “Cà phê sáng”",
+      "category": "Âm nhạc & Audio",
+      "description": "Lo-fi nhẹ 72 BPM cho vlog buổi sáng và video nấu ăn. File MP3 160 kbps, dài 23 giây.",
+      "price": "0.02",
+      "transferPrice": "0.9",
+      "royalty": 15
+    },
+    {
+      "file": "nhac-02-mua-ngoai-hien.mp3",
+      "title": "Nhạc nền lo-fi “Mưa ngoài hiên”",
+      "category": "Âm nhạc & Audio",
+      "description": "Giai điệu trầm, chậm, hợp làm nền cho podcast kể chuyện. File MP3 160 kbps, dài 25 giây.",
+      "price": "0.02",
+      "transferPrice": "",
+      "royalty": 15
+    },
+    {
+      "file": "nhac-03-duong-ve-nha.mp3",
+      "title": "Nhạc nền lo-fi “Đường về nhà”",
+      "category": "Âm nhạc & Audio",
+      "description": "Nhạc nền ấm áp 80 BPM cho video du lịch, nhật ký hành trình. File MP3 160 kbps, dài 21 giây.",
+      "price": "0.025",
+      "transferPrice": "1.1",
+      "royalty": 15
+    },
+    {
+      "file": "nhac-04-thu-vien-dem.mp3",
+      "title": "Nhạc nền lo-fi “Thư viện đêm”",
+      "category": "Âm nhạc & Audio",
+      "description": "Nhịp đều, ít biến động, dành cho video học bài và tập trung. File MP3 160 kbps, dài 24 giây.",
+      "price": "0.02",
+      "transferPrice": "",
+      "royalty": 15
+    },
+    {
+      "file": "nhac-05-nang-tren-ban-cong.mp3",
+      "title": "Nhạc nền lo-fi “Nắng trên ban công”",
+      "category": "Âm nhạc & Audio",
+      "description": "Tươi sáng 86 BPM, hợp video giới thiệu sản phẩm thủ công. File MP3 160 kbps, dài 20 giây.",
+      "price": "0.03",
+      "transferPrice": "1.3",
+      "royalty": 15
+    },
+    {
+      "file": "nhac-06-ga-tau-cu.mp3",
+      "title": "Nhạc nền lo-fi “Ga tàu cũ”",
+      "category": "Âm nhạc & Audio",
+      "description": "Hoài niệm, chậm rãi, dùng cho phim ngắn và phóng sự ảnh. File MP3 160 kbps, dài 26 giây.",
+      "price": "0.02",
+      "transferPrice": "0.8",
+      "royalty": 15
+    },
+    {
+      "file": "nhac-07-pho-len-den.mp3",
+      "title": "Nhạc nền lo-fi “Phố lên đèn”",
+      "category": "Âm nhạc & Audio",
+      "description": "Lo-fi thành thị 82 BPM cho video đêm và livestream trò chuyện. File MP3 160 kbps, dài 21 giây.",
+      "price": "0.025",
+      "transferPrice": "",
+      "royalty": 15
+    },
+    {
+      "file": "nhac-08-canh-dong-chieu.mp3",
+      "title": "Nhạc nền lo-fi “Cánh đồng chiều”",
+      "category": "Âm nhạc & Audio",
+      "description": "Thư thái 74 BPM, làm nền cho video thiên nhiên và thiền. File MP3 160 kbps, dài 22 giây.",
+      "price": "0.02",
+      "transferPrice": "1",
+      "royalty": 15
+    },
+    {
+      "file": "nhac-09-ban-phim-khuya.mp3",
+      "title": "Nhạc nền lo-fi “Bàn phím khuya”",
+      "category": "Âm nhạc & Audio",
+      "description": "Nhịp đều 88 BPM cho video lập trình và hậu trường làm việc. File MP3 160 kbps, dài 19 giây.",
+      "price": "0.03",
+      "transferPrice": "",
+      "royalty": 15
+    },
+    {
+      "file": "nhac-10-tam-biet-mua-he.mp3",
+      "title": "Nhạc nền lo-fi “Tạm biệt mùa hè”",
+      "category": "Âm nhạc & Audio",
+      "description": "Bản kết nhẹ nhàng 76 BPM cho đoạn cuối video và lời cảm ơn. File MP3 160 kbps, dài 22 giây.",
+      "price": "0.025",
+      "transferPrice": "1.2",
+      "royalty": 15
+    },
+    {
+      "file": "anh-01-hoang-hon-tim.jpg",
+      "title": "Tranh số “Hoàng hôn tím trên dãy núi”",
+      "category": "Hình ảnh & Đồ họa",
+      "description": "Phong cảnh núi nhiều lớp trong ánh hoàng hôn tím. File JPEG 1600×1000.",
+      "price": "0.02",
+      "transferPrice": "1",
+      "royalty": 10
+    },
+    {
+      "file": "anh-02-rung-suong-xanh.jpg",
+      "title": "Tranh số “Rừng sương xanh”",
+      "category": "Hình ảnh & Đồ họa",
+      "description": "Dãy núi phủ sương tông xanh lục, hợp làm hình nền. File JPEG 1600×1000.",
+      "price": "0.02",
+      "transferPrice": "0.9",
+      "royalty": 10
+    },
+    {
+      "file": "anh-03-binh-minh-dao-xa.jpg",
+      "title": "Tranh số “Bình minh đảo xa”",
+      "category": "Hình ảnh & Đồ họa",
+      "description": "Mặt trời mọc sau các lớp đảo đá, tông cam đỏ. File JPEG 1600×1000.",
+      "price": "0.025",
+      "transferPrice": "1.2",
+      "royalty": 10
+    },
+    {
+      "file": "anh-04-nui-bang-lam.jpg",
+      "title": "Tranh số “Núi băng lam”",
+      "category": "Hình ảnh & Đồ họa",
+      "description": "Dãy núi lạnh tông xanh lam, phong cách tối giản. File JPEG 1600×1000.",
+      "price": "0.02",
+      "transferPrice": "",
+      "royalty": 10
+    },
+    {
+      "file": "anh-05-pho-dem-xanh.jpg",
+      "title": "Tranh số “Phố đêm ánh xanh”",
+      "category": "Hình ảnh & Đồ họa",
+      "description": "Phố cổ về đêm với đèn lồng tông xanh ngọc. File JPEG 1600×1000.",
+      "price": "0.02",
+      "transferPrice": "1",
+      "royalty": 10
+    },
+    {
+      "file": "anh-06-pho-co-dem-ram.jpg",
+      "title": "Tranh số “Phố cổ đêm rằm”",
+      "category": "Hình ảnh & Đồ họa",
+      "description": "Dãy nhà phố cổ sáng đèn, đèn lồng đỏ giăng ngang. File JPEG 1600×1000.",
+      "price": "0.03",
+      "transferPrice": "1.5",
+      "royalty": 10
+    },
+    {
+      "file": "anh-07-pho-hong-dem-hoi.jpg",
+      "title": "Tranh số “Phố hồng đêm hội”",
+      "category": "Hình ảnh & Đồ họa",
+      "description": "Biến thể tông hồng tím của phố đêm lễ hội. File JPEG 1600×1000.",
+      "price": "0.02",
+      "transferPrice": "",
+      "royalty": 10
+    },
+    {
+      "file": "anh-08-truu-tuong-san-ho.jpg",
+      "title": "Trừu tượng “San hô”",
+      "category": "Hình ảnh & Đồ họa",
+      "description": "Tranh trừu tượng hình tròn chồng lớp, tông cam san hô. File JPEG 1600×1000.",
+      "price": "0.015",
+      "transferPrice": "0.7",
+      "royalty": 10
+    },
+    {
+      "file": "anh-09-truu-tuong-dai-duong.jpg",
+      "title": "Trừu tượng “Đại dương”",
+      "category": "Hình ảnh & Đồ họa",
+      "description": "Tranh trừu tượng tông xanh biển, hợp ảnh bìa bài viết. File JPEG 1600×1000.",
+      "price": "0.015",
+      "transferPrice": "0.7",
+      "royalty": 10
+    },
+    {
+      "file": "anh-10-truu-tuong-rung-thu.jpg",
+      "title": "Trừu tượng “Rừng thu”",
+      "category": "Hình ảnh & Đồ họa",
+      "description": "Tranh trừu tượng tông vàng lá, dùng làm nền slide. File JPEG 1600×1000.",
+      "price": "0.015",
+      "transferPrice": "",
+      "royalty": 10
+    },
+    {
+      "file": "code-01-simple-token.sol",
+      "title": "Token ERC-20 tối giản",
+      "category": "Phần mềm & Source Code",
+      "description": "Hợp đồng token ERC-20 dựa trên OpenZeppelin, có giới hạn tổng cung và quyền đúc của chủ sở hữu.",
+      "price": "0.04",
+      "transferPrice": "2",
+      "royalty": 5
+    },
+    {
+      "file": "code-02-token-vesting.sol",
+      "title": "Hợp đồng trả dần token (vesting)",
+      "category": "Phần mềm & Source Code",
+      "description": "Khóa token và mở dần tuyến tính theo thời gian cho một người thụ hưởng, có giai đoạn chờ (cliff).",
+      "price": "0.05",
+      "transferPrice": "2.5",
+      "royalty": 5
+    },
+    {
+      "file": "code-03-simple-escrow.sol",
+      "title": "Hợp đồng ký quỹ hai bên",
+      "category": "Phần mềm & Source Code",
+      "description": "Người mua gửi tiền vào hợp đồng; tiền chỉ về người bán khi người mua xác nhận, hoặc hoàn lại khi quá hạn.",
+      "price": "0.04",
+      "transferPrice": "",
+      "royalty": 5
+    },
+    {
+      "file": "code-04-debounce-throttle.js",
+      "title": "Tiện ích debounce và throttle",
+      "category": "Phần mềm & Source Code",
+      "description": "Hai hàm giới hạn tần suất gọi hàm cho sự kiện cuộn trang, gõ phím, đổi kích thước cửa sổ.",
+      "price": "0.01",
+      "transferPrice": "0.4",
+      "royalty": 5
+    },
+    {
+      "file": "code-05-merkle-tree.js",
+      "title": "Cây Merkle bằng JavaScript",
+      "category": "Phần mềm & Source Code",
+      "description": "Dựng cây Merkle từ danh sách lá, sinh bằng chứng và kiểm tra bằng chứng với SHA-256 của Web Crypto.",
+      "price": "0.03",
+      "transferPrice": "1.2",
+      "royalty": 5
+    },
+    {
+      "file": "code-06-rate-limiter.ts",
+      "title": "Bộ giới hạn tần suất (token bucket)",
+      "category": "Phần mềm & Source Code",
+      "description": "Lớp TypeScript giới hạn số yêu cầu theo thuật toán thùng token, dùng cho API và bot.",
+      "price": "0.02",
+      "transferPrice": "0.9",
+      "royalty": 5
+    },
+    {
+      "file": "code-07-lru-cache.py",
+      "title": "Bộ nhớ đệm LRU bằng Python",
+      "category": "Phần mềm & Source Code",
+      "description": "Lớp LRUCache dùng OrderedDict, có thống kê tỷ lệ trúng và decorator ghi nhớ kết quả hàm.",
+      "price": "0.015",
+      "transferPrice": "0.6",
+      "royalty": 5
+    },
+    {
+      "file": "code-08-csv-report.py",
+      "title": "Script tổng hợp báo cáo từ CSV",
+      "category": "Phần mềm & Source Code",
+      "description": "Đọc file CSV bán hàng, gom doanh thu theo tháng và theo sản phẩm, in bảng tổng hợp ra màn hình.",
+      "price": "0.015",
+      "transferPrice": "",
+      "royalty": 5
+    },
+    {
+      "file": "code-09-binary-search.py",
+      "title": "Tìm kiếm nhị phân và các biến thể",
+      "category": "Phần mềm & Source Code",
+      "description": "Ba hàm tìm kiếm nhị phân: vị trí chính xác, cận dưới, cận trên — kèm kiểm thử tự chạy.",
+      "price": "0.01",
+      "transferPrice": "0.3",
+      "royalty": 5
+    },
+    {
+      "file": "code-10-date-utils.ts",
+      "title": "Tiện ích ngày tháng tiếng Việt",
+      "category": "Phần mềm & Source Code",
+      "description": "Các hàm TypeScript định dạng ngày, tính khoảng cách thời gian kiểu “3 ngày trước” và ngày làm việc.",
+      "price": "0.015",
+      "transferPrice": "0.5",
+      "royalty": 5
+    },
+    {
+      "file": "video-01-web3-thuc-chien.mp4",
+      "title": "Web3 thực chiến — Bài 1: Hàm băm là gì?",
+      "category": "Khóa học & Video",
+      "description": "Video tóm tắt bài 1/10 của khóa Web3 thực chiến: biến dữ liệu bất kỳ thành chuỗi độ dài cố định; đổi một ký tự, mã băm đổi hoàn toàn; không thể suy ngược từ mã băm ra dữ liệu. MP4 1280×720, dài 8 giây, có nhạc nền.",
+      "price": "0.02",
+      "transferPrice": "",
+      "royalty": 20
+    },
+    {
+      "file": "video-02-web3-thuc-chien.mp4",
+      "title": "Web3 thực chiến — Bài 2: Cây Merkle",
+      "category": "Khóa học & Video",
+      "description": "Video tóm tắt bài 2/10 của khóa Web3 thực chiến: băm từng cặp lá cho tới khi còn một gốc; gốc merkle đại diện cho cả khối giao dịch; chứng minh một giao dịch chỉ cần log₂(n) mã băm. MP4 1280×720, dài 8 giây, có nhạc nền.",
+      "price": "0.02",
+      "transferPrice": "",
+      "royalty": 20
+    },
+    {
+      "file": "video-03-web3-thuc-chien.mp4",
+      "title": "Web3 thực chiến — Bài 3: Khóa công khai và chữ ký số",
+      "category": "Khóa học & Video",
+      "description": "Video tóm tắt bài 3/10 của khóa Web3 thực chiến: khóa riêng dùng để ký, tuyệt đối không chia sẻ; khóa công khai cho mọi người kiểm tra chữ ký; địa chỉ ví được suy ra từ khóa công khai. MP4 1280×720, dài 8 giây, có nhạc nền.",
+      "price": "0.02",
+      "transferPrice": "1",
+      "royalty": 20
+    },
+    {
+      "file": "video-04-web3-thuc-chien.mp4",
+      "title": "Web3 thực chiến — Bài 4: Bằng chứng công việc (PoW)",
+      "category": "Khóa học & Video",
+      "description": "Video tóm tắt bài 4/10 của khóa Web3 thực chiến: thợ đào thử số ngẫu nhiên để tìm mã băm hợp lệ; tốn điện nên gian lận rất đắt; chuỗi dài nhất được coi là chuỗi đúng. MP4 1280×720, dài 8 giây, có nhạc nền.",
+      "price": "0.02",
+      "transferPrice": "",
+      "royalty": 20
+    },
+    {
+      "file": "video-05-web3-thuc-chien.mp4",
+      "title": "Web3 thực chiến — Bài 5: Bằng chứng cổ phần (PoS)",
+      "category": "Khóa học & Video",
+      "description": "Video tóm tắt bài 5/10 của khóa Web3 thực chiến: người xác thực đặt cọc tài sản để được chọn; gian lận thì mất tiền cọc; tiết kiệm năng lượng hơn pow rất nhiều. MP4 1280×720, dài 8 giây, có nhạc nền.",
+      "price": "0.02",
+      "transferPrice": "",
+      "royalty": 20
+    },
+    {
+      "file": "video-06-web3-thuc-chien.mp4",
+      "title": "Web3 thực chiến — Bài 6: Ethereum và EVM",
+      "category": "Khóa học & Video",
+      "description": "Video tóm tắt bài 6/10 của khóa Web3 thực chiến: evm là máy ảo chạy giống nhau trên mọi nút; mỗi phép tính đều tốn gas; trạng thái gồm số dư và bộ nhớ của hợp đồng. MP4 1280×720, dài 8 giây, có nhạc nền.",
+      "price": "0.02",
+      "transferPrice": "1",
+      "royalty": 20
+    },
+    {
+      "file": "video-07-web3-thuc-chien.mp4",
+      "title": "Web3 thực chiến — Bài 7: Hợp đồng thông minh đầu tiên",
+      "category": "Khóa học & Video",
+      "description": "Video tóm tắt bài 7/10 của khóa Web3 thực chiến: viết bằng solidity, biên dịch ra bytecode; triển khai một lần, mã không đổi được; gọi hàm bằng giao dịch có chữ ký. MP4 1280×720, dài 8 giây, có nhạc nền.",
+      "price": "0.02",
+      "transferPrice": "",
+      "royalty": 20
+    },
+    {
+      "file": "video-08-web3-thuc-chien.mp4",
+      "title": "Web3 thực chiến — Bài 8: Token ERC-20 và NFT ERC-721",
+      "category": "Khóa học & Video",
+      "description": "Video tóm tắt bài 8/10 của khóa Web3 thực chiến: erc-20: mọi token giống hệt nhau; erc-721: mỗi token là duy nhất; chuẩn chung giúp ví và sàn nào cũng hiểu. MP4 1280×720, dài 8 giây, có nhạc nền.",
+      "price": "0.02",
+      "transferPrice": "",
+      "royalty": 20
+    },
+    {
+      "file": "video-09-web3-thuc-chien.mp4",
+      "title": "Web3 thực chiến — Bài 9: Kết nối DApp với ví",
+      "category": "Khóa học & Video",
+      "description": "Video tóm tắt bài 9/10 của khóa Web3 thực chiến: giao diện đọc dữ liệu qua nút rpc; ví ký giao dịch, trang web không giữ khóa; luôn kiểm tra đúng mạng trước khi gửi. MP4 1280×720, dài 8 giây, có nhạc nền.",
+      "price": "0.02",
+      "transferPrice": "1",
+      "royalty": 20
+    },
+    {
+      "file": "video-10-web3-thuc-chien.mp4",
+      "title": "Web3 thực chiến — Bài 10: Bảo mật hợp đồng thông minh",
+      "category": "Khóa học & Video",
+      "description": "Video tóm tắt bài 10/10 của khóa Web3 thực chiến: kiểm tra – cập nhật – rồi mới chuyển tiền; chống re-entrancy bằng nonreentrant; viết kiểm thử cho cả kịch bản tấn công. MP4 1280×720, dài 8 giây, có nhạc nền.",
+      "price": "0.02",
+      "transferPrice": "",
+      "royalty": 20
+    },
+    {
+      "file": "khac-01-du-lieu-thoi-tiet-mau.csv",
+      "title": "Bộ dữ liệu thời tiết mẫu 30 ngày",
+      "category": "Lĩnh vực Khác",
+      "description": "Dữ liệu tổng hợp nhiệt độ, độ ẩm, lượng mưa theo ngày để thực hành phân tích và vẽ biểu đồ. File CSV 30 dòng.",
+      "price": "0.01",
+      "transferPrice": "0.3",
+      "royalty": 10
+    },
+    {
+      "file": "khac-02-doanh-thu-mau-12-thang.csv",
+      "title": "Dữ liệu doanh thu mẫu 12 tháng",
+      "category": "Lĩnh vực Khác",
+      "description": "Số liệu giả lập doanh thu, số đơn hàng và lợi nhuận theo tháng cho bài tập bảng điều khiển kinh doanh.",
+      "price": "0.01",
+      "transferPrice": "",
+      "royalty": 10
+    },
+    {
+      "file": "khac-03-bang-mau-hoang-hon.json",
+      "title": "Bảng màu thương hiệu “Hoàng hôn”",
+      "category": "Lĩnh vực Khác",
+      "description": "Bộ 5 màu kèm gợi ý dùng cho nền, chữ và điểm nhấn. File JSON nhập được vào công cụ thiết kế.",
+      "price": "0.008",
+      "transferPrice": "0.2",
+      "royalty": 10
+    },
+    {
+      "file": "khac-04-trac-nghiem-blockchain.json",
+      "title": "Bộ 10 câu hỏi trắc nghiệm blockchain",
+      "category": "Lĩnh vực Khác",
+      "description": "Ngân hàng câu hỏi có đáp án về mã băm, token, gas và bảo mật hợp đồng. File JSON dùng cho ứng dụng thi thử.",
+      "price": "0.012",
+      "transferPrice": "0.4",
+      "royalty": 10
+    },
+    {
+      "file": "khac-05-lich-bien-tap-4-tuan.csv",
+      "title": "Mẫu lịch biên tập nội dung 4 tuần",
+      "category": "Lĩnh vực Khác",
+      "description": "Khung lịch đăng bài 3 buổi mỗi tuần cho blog, mạng xã hội và email. File CSV mở bằng Excel.",
+      "price": "0.008",
+      "transferPrice": "",
+      "royalty": 10
+    },
+    {
+      "file": "khac-06-mau-hop-dong-cap-phep.txt",
+      "title": "Mẫu hợp đồng cấp phép nội dung số",
+      "category": "Lĩnh vực Khác",
+      "description": "Mẫu hợp đồng 5 điều khoản cho việc cấp phép không độc quyền một tác phẩm số. Văn bản tham khảo, cần luật sư rà soát trước khi dùng.",
+      "price": "0.015",
+      "transferPrice": "0.5",
+      "royalty": 10
+    },
+    {
+      "file": "khac-07-mau-ke-hoach-du-an.md",
+      "title": "Mẫu kế hoạch dự án một trang",
+      "category": "Lĩnh vực Khác",
+      "description": "Khung kế hoạch gọn trong một trang: mục tiêu, phạm vi, mốc thời gian, rủi ro và người chịu trách nhiệm.",
+      "price": "0.008",
+      "transferPrice": "0.2",
+      "royalty": 10
+    },
+    {
+      "file": "khac-08-tu-khoa-seo-ban-quyen.csv",
+      "title": "Bộ từ khóa SEO chủ đề bản quyền số",
+      "category": "Lĩnh vực Khác",
+      "description": "Mười từ khóa kèm lượt tìm ước tính (số liệu minh họa) và mức cạnh tranh để lập kế hoạch nội dung.",
+      "price": "0.01",
+      "transferPrice": "",
+      "royalty": 10
+    },
+    {
+      "file": "khac-09-preset-mau-phim-am.json",
+      "title": "Preset chỉnh màu “Phim điện ảnh ấm”",
+      "category": "Lĩnh vực Khác",
+      "description": "Bộ thông số chỉnh màu ảnh phong cách phim: phơi sáng, tương phản, tách tông và hạt nhiễu. File JSON.",
+      "price": "0.008",
+      "transferPrice": "0.2",
+      "royalty": 10
+    },
+    {
+      "file": "khac-10-checklist-ra-mat-san-pham.md",
+      "title": "Checklist ra mắt sản phẩm",
+      "category": "Lĩnh vực Khác",
+      "description": "Danh sách việc cần làm theo bốn mốc: hai tuần trước, một tuần trước, ngày ra mắt và một tuần sau.",
+      "price": "0.008",
+      "transferPrice": "",
+      "royalty": 10
+    }
+  ]
+}

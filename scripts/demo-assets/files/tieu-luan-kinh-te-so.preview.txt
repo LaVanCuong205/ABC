@@ -1,0 +1,17 @@
+TIỂU LUẬN
+KINH TẾ SỐ VIỆT NAM 2026: THANH TOÁN, THƯƠNG MẠI VÀ TÀI SẢN SỐ
+
+Môn học: Kinh tế số và chuyển đổi số
+Tác giả: Trần Quốc Bình
+
+
+MỞ ĐẦU
+
+Kinh tế số không còn là một khu vực riêng nằm cạnh nền kinh tế truyền thống. Nó đã trở thành lớp hạ tầng mà gần như mọi hoạt động mua bán, thanh toán và cung cấp dịch vụ đều đi qua. Một người bán hàng ở chợ nhận tiền bằng mã QR, một xưởng may nhỏ nhận đơn qua sàn thương mại điện tử, một nhạc sĩ độc lập phát hành ca khúc trên nền tảng trực tuyến — tất cả đều đang tham gia kinh tế số, dù họ có gọi tên nó hay không.
+
+Tiểu luận này xem xét ba mảng có tác động rõ nhất tới đời sống: thanh toán số, thương mại điện tử và tài sản số. Với mỗi mảng, bài viết trình bày động lực phát triển, những điểm nghẽn còn tồn tại và một số gợi ý chính sách. Bài viết mang tính phân tích định tính; các nhận định dựa trên quan sát thị trường và tài liệu công khai, không nhằm thay thế số liệu thống kê chính thức.
+
+
+PHẦN 1. THANH TOÁN SỐ
+
+1.1. Động lực

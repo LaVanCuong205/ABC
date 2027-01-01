@@ -1,0 +1,30 @@
+{
+  "ten": "Bảng màu Hoàng hôn",
+  "mau": [
+    {
+      "ten": "Cam chính",
+      "hex": "#F97316"
+    },
+    {
+      "ten": "Tím đậm",
+      "hex": "#7C3AED"
+    },
+    {
+      "ten": "Vàng nắng",
+      "hex": "#FACC15"
+    },
+    {
+      "ten": "Xanh đêm",
+      "hex": "#1E1B4B"
+    },
+    {
+      "ten": "Kem nền",
+      "hex": "#FFF7ED"
+    }
+  ],
+  "goi_y": {
+    "nen": "#FFF7ED",
+    "chu": "#1E1B4B",
+    "nhan": "#F97316"
+  }
+}

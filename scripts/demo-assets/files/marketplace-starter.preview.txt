@@ -1,0 +1,30 @@
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.20;
+
+import {IERC721} from "@openzeppelin/contracts/token/ERC721/IERC721.sol";
+import {ReentrancyGuard} from "@openzeppelin/contracts/utils/ReentrancyGuard.sol";
+
+/**
+ * @title MarketplaceStarter
+ * @notice Sàn mua bán NFT tối giản: niêm yết giá cố định, mua ngay, thu phí nền tảng.
+ *         NFT vẫn nằm trong ví người bán cho tới khi có người mua (không ký gửi),
+ *         tiền bán được ghi nợ và người bán tự rút (pull payment).
+ */
+contract MarketplaceStarter is ReentrancyGuard {
+    struct Listing {
+        address seller;
+        uint256 price;
+    }
+
+    uint256 public constant MAX_FEE_BPS = 1000; // 10%
+
+    address public owner;
+    uint256 public feeBps;
+
+    /// @dev nft => tokenId => thông tin niêm yết
+    mapping(address => mapping(uint256 => Listing)) public listings;
+    /// @dev số ETH mỗi địa chỉ được rút
+    mapping(address => uint256) public pendingWithdrawals;
+
+    event Listed(address indexed nft, uint256 indexed tokenId, address indexed seller, uint256 price);
+    event Cancelled(address indexed nft, uint256 indexed tokenId);

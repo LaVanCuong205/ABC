@@ -1,0 +1,14 @@
+{
+  "ten": "Phim điện ảnh ấm",
+  "phoi_sang": 0.1,
+  "tuong_phan": 12,
+  "vung_sang": -18,
+  "vung_toi": 14,
+  "nhiet_do_mau": 6200,
+  "do_bao_hoa": -8,
+  "hat_nhieu": 14,
+  "tach_tong": {
+    "vung_sang": "#F2C185",
+    "vung_toi": "#2E4057"
+  }
+}

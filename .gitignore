@@ -1,0 +1,43 @@
+# Node modules
+/node_modules
+
+# Compilation output
+/dist
+
+# pnpm deploy output
+/bundle
+
+# Hardhat Build Artifacts
+/artifacts
+
+# Hardhat compilation (v2) support directory
+/cache
+
+# Typechain output
+/types
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Hardhat coverage reports
+/coverage
+
+# Gas snapshot files
+/.gas-snapshot
+
+# Snapshot cheatcodes output
+/snapshots
+
+# Dữ liệu blockchain cục bộ (Anvil)
+/.chain
+
+# Local SHA original file storage (Vite dev/preview)
+/frontend/.sha_storage
+
+# Ghi chú riêng, không đưa lên Git
+*.local.txt
+
+# Visual Studio
+/.vs

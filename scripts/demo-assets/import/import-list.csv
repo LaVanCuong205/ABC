@@ -1,0 +1,61 @@
+﻿file,title,category,description,price,transferPrice,royalty
+sach-01-nhap-mon-python-phan-tich-du-lieu.md,Nhập môn Python cho phân tích dữ liệu,Sách & Văn bản,"Tài liệu 4 phần cho người mới: cài môi trường, đọc dữ liệu bằng pandas, làm sạch và trực quan hóa.",0.03,1.2,10
+sach-02-cam-nang-git-cho-nhom.md,Cẩm nang Git cho nhóm phát triển,Sách & Văn bản,"Quy ước nhánh, cách viết commit, quy trình review và xử lý xung đột cho nhóm 3–10 người.",0.02,0.9,10
+sach-03-so-tay-an-toan-thong-tin.md,Sổ tay an toàn thông tin cho sinh viên,Sách & Văn bản,"Mười thói quen bảo vệ tài khoản, thiết bị và dữ liệu cá nhân, viết ngắn gọn, áp dụng được ngay.",0.015,,10
+sach-04-huong-dan-viet-bao-cao-khoa-hoc.md,Hướng dẫn viết báo cáo khoa học,Sách & Văn bản,"Cấu trúc IMRaD, cách viết tóm tắt, trình bày bảng biểu và trích dẫn tài liệu tham khảo.",0.02,0.8,10
+sach-05-tap-tho-mua-nuoc-noi.txt,Tập thơ “Mùa nước nổi”,Sách & Văn bản,"Năm bài thơ ngắn về miền Tây mùa lũ: con nước, bông điên điển, chiếc xuồng và bữa cơm chiều.",0.01,0.5,15
+sach-06-truyen-ngan-chuyen-xe-cuoi-ngay.txt,Truyện ngắn “Chuyến xe cuối ngày”,Sách & Văn bản,Truyện ngắn về người lái xe buýt tuyến ngoại thành và vị khách quen đi chuyến cuối mỗi tối.,0.01,0.4,15
+sach-07-giao-trinh-sql-can-ban.md,Giáo trình SQL căn bản,Sách & Văn bản,"Từ SELECT đầu tiên đến JOIN, GROUP BY và chỉ mục, kèm ví dụ trên cơ sở dữ liệu bán hàng.",0.025,1,10
+sach-08-cam-nang-khoi-nghiep-tinh-gon.md,Cẩm nang khởi nghiệp tinh gọn,Sách & Văn bản,"Vòng lặp xây dựng – đo lường – học hỏi, sản phẩm khả dụng tối thiểu và cách phỏng vấn khách hàng.",0.03,1.5,10
+sach-09-ghi-chep-kien-truc-microservices.md,Ghi chép kiến trúc microservices,Sách & Văn bản,"Khi nào nên tách dịch vụ, giao tiếp đồng bộ và bất đồng bộ, dữ liệu phân tán và quan sát hệ thống.",0.035,1.8,10
+sach-10-tu-dien-thuat-ngu-blockchain.md,Từ điển thuật ngữ blockchain Việt – Anh,Sách & Văn bản,"Giải thích ngắn gọn hơn 20 thuật ngữ blockchain thường gặp, kèm tên tiếng Anh tương ứng.",0.015,0.6,10
+nhac-01-ca-phe-sang.mp3,Nhạc nền lo-fi “Cà phê sáng”,Âm nhạc & Audio,"Lo-fi nhẹ 72 BPM cho vlog buổi sáng và video nấu ăn. File MP3 160 kbps, dài 23 giây.",0.02,0.9,15
+nhac-02-mua-ngoai-hien.mp3,Nhạc nền lo-fi “Mưa ngoài hiên”,Âm nhạc & Audio,"Giai điệu trầm, chậm, hợp làm nền cho podcast kể chuyện. File MP3 160 kbps, dài 25 giây.",0.02,,15
+nhac-03-duong-ve-nha.mp3,Nhạc nền lo-fi “Đường về nhà”,Âm nhạc & Audio,"Nhạc nền ấm áp 80 BPM cho video du lịch, nhật ký hành trình. File MP3 160 kbps, dài 21 giây.",0.025,1.1,15
+nhac-04-thu-vien-dem.mp3,Nhạc nền lo-fi “Thư viện đêm”,Âm nhạc & Audio,"Nhịp đều, ít biến động, dành cho video học bài và tập trung. File MP3 160 kbps, dài 24 giây.",0.02,,15
+nhac-05-nang-tren-ban-cong.mp3,Nhạc nền lo-fi “Nắng trên ban công”,Âm nhạc & Audio,"Tươi sáng 86 BPM, hợp video giới thiệu sản phẩm thủ công. File MP3 160 kbps, dài 20 giây.",0.03,1.3,15
+nhac-06-ga-tau-cu.mp3,Nhạc nền lo-fi “Ga tàu cũ”,Âm nhạc & Audio,"Hoài niệm, chậm rãi, dùng cho phim ngắn và phóng sự ảnh. File MP3 160 kbps, dài 26 giây.",0.02,0.8,15
+nhac-07-pho-len-den.mp3,Nhạc nền lo-fi “Phố lên đèn”,Âm nhạc & Audio,"Lo-fi thành thị 82 BPM cho video đêm và livestream trò chuyện. File MP3 160 kbps, dài 21 giây.",0.025,,15
+nhac-08-canh-dong-chieu.mp3,Nhạc nền lo-fi “Cánh đồng chiều”,Âm nhạc & Audio,"Thư thái 74 BPM, làm nền cho video thiên nhiên và thiền. File MP3 160 kbps, dài 22 giây.",0.02,1,15
+nhac-09-ban-phim-khuya.mp3,Nhạc nền lo-fi “Bàn phím khuya”,Âm nhạc & Audio,"Nhịp đều 88 BPM cho video lập trình và hậu trường làm việc. File MP3 160 kbps, dài 19 giây.",0.03,,15
+nhac-10-tam-biet-mua-he.mp3,Nhạc nền lo-fi “Tạm biệt mùa hè”,Âm nhạc & Audio,"Bản kết nhẹ nhàng 76 BPM cho đoạn cuối video và lời cảm ơn. File MP3 160 kbps, dài 22 giây.",0.025,1.2,15
+anh-01-hoang-hon-tim.jpg,Tranh số “Hoàng hôn tím trên dãy núi”,Hình ảnh & Đồ họa,Phong cảnh núi nhiều lớp trong ánh hoàng hôn tím. File JPEG 1600×1000.,0.02,1,10
+anh-02-rung-suong-xanh.jpg,Tranh số “Rừng sương xanh”,Hình ảnh & Đồ họa,"Dãy núi phủ sương tông xanh lục, hợp làm hình nền. File JPEG 1600×1000.",0.02,0.9,10
+anh-03-binh-minh-dao-xa.jpg,Tranh số “Bình minh đảo xa”,Hình ảnh & Đồ họa,"Mặt trời mọc sau các lớp đảo đá, tông cam đỏ. File JPEG 1600×1000.",0.025,1.2,10
+anh-04-nui-bang-lam.jpg,Tranh số “Núi băng lam”,Hình ảnh & Đồ họa,"Dãy núi lạnh tông xanh lam, phong cách tối giản. File JPEG 1600×1000.",0.02,,10
+anh-05-pho-dem-xanh.jpg,Tranh số “Phố đêm ánh xanh”,Hình ảnh & Đồ họa,Phố cổ về đêm với đèn lồng tông xanh ngọc. File JPEG 1600×1000.,0.02,1,10
+anh-06-pho-co-dem-ram.jpg,Tranh số “Phố cổ đêm rằm”,Hình ảnh & Đồ họa,"Dãy nhà phố cổ sáng đèn, đèn lồng đỏ giăng ngang. File JPEG 1600×1000.",0.03,1.5,10
+anh-07-pho-hong-dem-hoi.jpg,Tranh số “Phố hồng đêm hội”,Hình ảnh & Đồ họa,Biến thể tông hồng tím của phố đêm lễ hội. File JPEG 1600×1000.,0.02,,10
+anh-08-truu-tuong-san-ho.jpg,Trừu tượng “San hô”,Hình ảnh & Đồ họa,"Tranh trừu tượng hình tròn chồng lớp, tông cam san hô. File JPEG 1600×1000.",0.015,0.7,10
+anh-09-truu-tuong-dai-duong.jpg,Trừu tượng “Đại dương”,Hình ảnh & Đồ họa,"Tranh trừu tượng tông xanh biển, hợp ảnh bìa bài viết. File JPEG 1600×1000.",0.015,0.7,10
+anh-10-truu-tuong-rung-thu.jpg,Trừu tượng “Rừng thu”,Hình ảnh & Đồ họa,"Tranh trừu tượng tông vàng lá, dùng làm nền slide. File JPEG 1600×1000.",0.015,,10
+code-01-simple-token.sol,Token ERC-20 tối giản,Phần mềm & Source Code,"Hợp đồng token ERC-20 dựa trên OpenZeppelin, có giới hạn tổng cung và quyền đúc của chủ sở hữu.",0.04,2,5
+code-02-token-vesting.sol,Hợp đồng trả dần token (vesting),Phần mềm & Source Code,"Khóa token và mở dần tuyến tính theo thời gian cho một người thụ hưởng, có giai đoạn chờ (cliff).",0.05,2.5,5
+code-03-simple-escrow.sol,Hợp đồng ký quỹ hai bên,Phần mềm & Source Code,"Người mua gửi tiền vào hợp đồng; tiền chỉ về người bán khi người mua xác nhận, hoặc hoàn lại khi quá hạn.",0.04,,5
+code-04-debounce-throttle.js,Tiện ích debounce và throttle,Phần mềm & Source Code,"Hai hàm giới hạn tần suất gọi hàm cho sự kiện cuộn trang, gõ phím, đổi kích thước cửa sổ.",0.01,0.4,5
+code-05-merkle-tree.js,Cây Merkle bằng JavaScript,Phần mềm & Source Code,"Dựng cây Merkle từ danh sách lá, sinh bằng chứng và kiểm tra bằng chứng với SHA-256 của Web Crypto.",0.03,1.2,5
+code-06-rate-limiter.ts,Bộ giới hạn tần suất (token bucket),Phần mềm & Source Code,"Lớp TypeScript giới hạn số yêu cầu theo thuật toán thùng token, dùng cho API và bot.",0.02,0.9,5
+code-07-lru-cache.py,Bộ nhớ đệm LRU bằng Python,Phần mềm & Source Code,"Lớp LRUCache dùng OrderedDict, có thống kê tỷ lệ trúng và decorator ghi nhớ kết quả hàm.",0.015,0.6,5
+code-08-csv-report.py,Script tổng hợp báo cáo từ CSV,Phần mềm & Source Code,"Đọc file CSV bán hàng, gom doanh thu theo tháng và theo sản phẩm, in bảng tổng hợp ra màn hình.",0.015,,5
+code-09-binary-search.py,Tìm kiếm nhị phân và các biến thể,Phần mềm & Source Code,"Ba hàm tìm kiếm nhị phân: vị trí chính xác, cận dưới, cận trên — kèm kiểm thử tự chạy.",0.01,0.3,5
+code-10-date-utils.ts,Tiện ích ngày tháng tiếng Việt,Phần mềm & Source Code,"Các hàm TypeScript định dạng ngày, tính khoảng cách thời gian kiểu “3 ngày trước” và ngày làm việc.",0.015,0.5,5
+video-01-web3-thuc-chien.mp4,Web3 thực chiến — Bài 1: Hàm băm là gì?,Khóa học & Video,"Video tóm tắt bài 1/10 của khóa Web3 thực chiến: biến dữ liệu bất kỳ thành chuỗi độ dài cố định; đổi một ký tự, mã băm đổi hoàn toàn; không thể suy ngược từ mã băm ra dữ liệu. MP4 1280×720, dài 8 giây, có nhạc nền.",0.02,,20
+video-02-web3-thuc-chien.mp4,Web3 thực chiến — Bài 2: Cây Merkle,Khóa học & Video,"Video tóm tắt bài 2/10 của khóa Web3 thực chiến: băm từng cặp lá cho tới khi còn một gốc; gốc merkle đại diện cho cả khối giao dịch; chứng minh một giao dịch chỉ cần log₂(n) mã băm. MP4 1280×720, dài 8 giây, có nhạc nền.",0.02,,20
+video-03-web3-thuc-chien.mp4,Web3 thực chiến — Bài 3: Khóa công khai và chữ ký số,Khóa học & Video,"Video tóm tắt bài 3/10 của khóa Web3 thực chiến: khóa riêng dùng để ký, tuyệt đối không chia sẻ; khóa công khai cho mọi người kiểm tra chữ ký; địa chỉ ví được suy ra từ khóa công khai. MP4 1280×720, dài 8 giây, có nhạc nền.",0.02,1,20
+video-04-web3-thuc-chien.mp4,Web3 thực chiến — Bài 4: Bằng chứng công việc (PoW),Khóa học & Video,"Video tóm tắt bài 4/10 của khóa Web3 thực chiến: thợ đào thử số ngẫu nhiên để tìm mã băm hợp lệ; tốn điện nên gian lận rất đắt; chuỗi dài nhất được coi là chuỗi đúng. MP4 1280×720, dài 8 giây, có nhạc nền.",0.02,,20
+video-05-web3-thuc-chien.mp4,Web3 thực chiến — Bài 5: Bằng chứng cổ phần (PoS),Khóa học & Video,"Video tóm tắt bài 5/10 của khóa Web3 thực chiến: người xác thực đặt cọc tài sản để được chọn; gian lận thì mất tiền cọc; tiết kiệm năng lượng hơn pow rất nhiều. MP4 1280×720, dài 8 giây, có nhạc nền.",0.02,,20
+video-06-web3-thuc-chien.mp4,Web3 thực chiến — Bài 6: Ethereum và EVM,Khóa học & Video,"Video tóm tắt bài 6/10 của khóa Web3 thực chiến: evm là máy ảo chạy giống nhau trên mọi nút; mỗi phép tính đều tốn gas; trạng thái gồm số dư và bộ nhớ của hợp đồng. MP4 1280×720, dài 8 giây, có nhạc nền.",0.02,1,20
+video-07-web3-thuc-chien.mp4,Web3 thực chiến — Bài 7: Hợp đồng thông minh đầu tiên,Khóa học & Video,"Video tóm tắt bài 7/10 của khóa Web3 thực chiến: viết bằng solidity, biên dịch ra bytecode; triển khai một lần, mã không đổi được; gọi hàm bằng giao dịch có chữ ký. MP4 1280×720, dài 8 giây, có nhạc nền.",0.02,,20
+video-08-web3-thuc-chien.mp4,Web3 thực chiến — Bài 8: Token ERC-20 và NFT ERC-721,Khóa học & Video,"Video tóm tắt bài 8/10 của khóa Web3 thực chiến: erc-20: mọi token giống hệt nhau; erc-721: mỗi token là duy nhất; chuẩn chung giúp ví và sàn nào cũng hiểu. MP4 1280×720, dài 8 giây, có nhạc nền.",0.02,,20
+video-09-web3-thuc-chien.mp4,Web3 thực chiến — Bài 9: Kết nối DApp với ví,Khóa học & Video,"Video tóm tắt bài 9/10 của khóa Web3 thực chiến: giao diện đọc dữ liệu qua nút rpc; ví ký giao dịch, trang web không giữ khóa; luôn kiểm tra đúng mạng trước khi gửi. MP4 1280×720, dài 8 giây, có nhạc nền.",0.02,1,20
+video-10-web3-thuc-chien.mp4,Web3 thực chiến — Bài 10: Bảo mật hợp đồng thông minh,Khóa học & Video,"Video tóm tắt bài 10/10 của khóa Web3 thực chiến: kiểm tra – cập nhật – rồi mới chuyển tiền; chống re-entrancy bằng nonreentrant; viết kiểm thử cho cả kịch bản tấn công. MP4 1280×720, dài 8 giây, có nhạc nền.",0.02,,20
+khac-01-du-lieu-thoi-tiet-mau.csv,Bộ dữ liệu thời tiết mẫu 30 ngày,Lĩnh vực Khác,"Dữ liệu tổng hợp nhiệt độ, độ ẩm, lượng mưa theo ngày để thực hành phân tích và vẽ biểu đồ. File CSV 30 dòng.",0.01,0.3,10
+khac-02-doanh-thu-mau-12-thang.csv,Dữ liệu doanh thu mẫu 12 tháng,Lĩnh vực Khác,"Số liệu giả lập doanh thu, số đơn hàng và lợi nhuận theo tháng cho bài tập bảng điều khiển kinh doanh.",0.01,,10
+khac-03-bang-mau-hoang-hon.json,Bảng màu thương hiệu “Hoàng hôn”,Lĩnh vực Khác,"Bộ 5 màu kèm gợi ý dùng cho nền, chữ và điểm nhấn. File JSON nhập được vào công cụ thiết kế.",0.008,0.2,10
+khac-04-trac-nghiem-blockchain.json,Bộ 10 câu hỏi trắc nghiệm blockchain,Lĩnh vực Khác,"Ngân hàng câu hỏi có đáp án về mã băm, token, gas và bảo mật hợp đồng. File JSON dùng cho ứng dụng thi thử.",0.012,0.4,10
+khac-05-lich-bien-tap-4-tuan.csv,Mẫu lịch biên tập nội dung 4 tuần,Lĩnh vực Khác,"Khung lịch đăng bài 3 buổi mỗi tuần cho blog, mạng xã hội và email. File CSV mở bằng Excel.",0.008,,10
+khac-06-mau-hop-dong-cap-phep.txt,Mẫu hợp đồng cấp phép nội dung số,Lĩnh vực Khác,"Mẫu hợp đồng 5 điều khoản cho việc cấp phép không độc quyền một tác phẩm số. Văn bản tham khảo, cần luật sư rà soát trước khi dùng.",0.015,0.5,10
+khac-07-mau-ke-hoach-du-an.md,Mẫu kế hoạch dự án một trang,Lĩnh vực Khác,"Khung kế hoạch gọn trong một trang: mục tiêu, phạm vi, mốc thời gian, rủi ro và người chịu trách nhiệm.",0.008,0.2,10
+khac-08-tu-khoa-seo-ban-quyen.csv,Bộ từ khóa SEO chủ đề bản quyền số,Lĩnh vực Khác,Mười từ khóa kèm lượt tìm ước tính (số liệu minh họa) và mức cạnh tranh để lập kế hoạch nội dung.,0.01,,10
+khac-09-preset-mau-phim-am.json,Preset chỉnh màu “Phim điện ảnh ấm”,Lĩnh vực Khác,"Bộ thông số chỉnh màu ảnh phong cách phim: phơi sáng, tương phản, tách tông và hạt nhiễu. File JSON.",0.008,0.2,10
+khac-10-checklist-ra-mat-san-pham.md,Checklist ra mắt sản phẩm,Lĩnh vực Khác,"Danh sách việc cần làm theo bốn mốc: hai tuần trước, một tuần trước, ngày ra mắt và một tuần sau.",0.008,,10

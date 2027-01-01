@@ -1,0 +1,26 @@
+# Lập trình Solidity từ cơ bản đến nâng cao
+
+*Giáo trình thực hành dành cho sinh viên công nghệ thông tin — bản 2026*
+
+> Mục tiêu của tài liệu: sau 6 chương, bạn tự viết, kiểm thử và triển khai được một hợp đồng thông minh có kiểm soát truy cập, phát sự kiện đầy đủ và chống được các lỗi bảo mật phổ biến.
+
+---
+
+## Chương 1. Tổng quan về EVM
+
+Máy ảo Ethereum (EVM) là một máy trạng thái chạy trên mọi nút của mạng. Mỗi giao dịch là một lần chuyển trạng thái: nút nhận giao dịch, thực thi bytecode của hợp đồng và ghi kết quả vào sổ cái. Vì mọi nút đều phải ra cùng một kết quả, EVM được thiết kế **tất định** — không có số ngẫu nhiên thật, không đọc được đồng hồ hệ thống, không gọi được ra Internet.
+
+Ba vùng nhớ bạn sẽ gặp hằng ngày:
+
+- **storage** — lưu vĩnh viễn trên chuỗi, đắt nhất. Ghi một ô mới tốn khoảng 20.000 gas.
+- **memory** — vùng nhớ tạm trong một lần gọi hàm, rẻ, bị xóa khi hàm kết thúc.
+- **calldata** — dữ liệu đầu vào chỉ đọc của giao dịch, rẻ nhất.
+
+Mọi phép tính đều phải trả **gas**. Gas không phải là tiền, mà là đơn vị đo công việc; phí giao dịch bằng lượng gas đã dùng nhân với giá gas tại thời điểm đó. Nếu hết gas giữa chừng, toàn bộ thay đổi trạng thái bị hoàn tác nhưng phí vẫn mất.
+
+### Bài tập
+
+1. Giải thích vì sao hợp đồng thông minh không thể tự gọi một API thời tiết.
+2. Một hàm ghi 3 biến `uint256` mới vào storage tốn tối thiểu bao nhiêu gas?
+
+## Chương 2. Kiểu dữ liệu và biến trạng thái

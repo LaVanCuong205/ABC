@@ -1,0 +1,22 @@
+MẪU HỢP ĐỒNG CẤP PHÉP SỬ DỤNG NỘI DUNG SỐ
+
+Bên cấp phép (Bên A): ........................................
+Bên được cấp phép (Bên B): ...................................
+
+Điều 1. Đối tượng
+Bên A cho phép Bên B sử dụng tác phẩm “....................” (mã băm SHA-256: ....................) theo các điều khoản dưới đây.
+
+Điều 2. Phạm vi
+Giấy phép không độc quyền, không chuyển nhượng. Bên B được dùng tác phẩm cho mục đích: ....................
+Bên B không được bán lại, cấp phép lại hoặc tuyên bố mình là tác giả.
+
+Điều 3. Thời hạn và phí
+Thời hạn: ........ tháng kể từ ngày ký. Phí cấp phép: ........ thanh toán một lần.
+
+Điều 4. Chấm dứt
+Giấy phép tự chấm dứt khi hết hạn hoặc khi Bên B vi phạm Điều 2. Sau khi chấm dứt, Bên B ngừng sử dụng tác phẩm trong sản phẩm mới.
+
+Điều 5. Giải quyết tranh chấp
+Hai bên ưu tiên thương lượng. Bản ghi đăng ký tác phẩm trên blockchain được dùng làm chứng cứ về thời điểm xác lập quyền.
+
+Đại diện Bên A                                Đại diện Bên B

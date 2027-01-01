@@ -1,0 +1,93 @@
+{
+  "solidity": {
+    "file": "solidity-co-ban-den-nang-cao.md",
+    "type": "text/markdown",
+    "preview": {
+      "file": "solidity-co-ban-den-nang-cao.preview.txt",
+      "type": "text/plain",
+      "kind": "text",
+      "format": "markdown",
+      "note": "Trích khoảng 22% nội dung"
+    },
+    "poster": null
+  },
+  "marketplace": {
+    "file": "marketplace-starter.sol",
+    "type": "text/plain",
+    "preview": {
+      "file": "marketplace-starter.preview.txt",
+      "type": "text/plain",
+      "kind": "text",
+      "format": "code",
+      "note": "Trích khoảng 20% nội dung"
+    },
+    "poster": null
+  },
+  "essay": {
+    "file": "tieu-luan-kinh-te-so.txt",
+    "type": "text/plain",
+    "preview": {
+      "file": "tieu-luan-kinh-te-so.preview.txt",
+      "type": "text/plain",
+      "kind": "text",
+      "format": "text",
+      "note": "Trích khoảng 18% nội dung"
+    },
+    "poster": null
+  },
+  "lofi": {
+    "file": "ha-noi-dem-lofi.mp3",
+    "type": "audio/mpeg",
+    "preview": {
+      "file": "ha-noi-dem-lofi.preview.mp3",
+      "type": "audio/mpeg",
+      "kind": "audio",
+      "note": "Nghe thử 20 giây đầu · bản gốc dài 0:52"
+    },
+    "poster": null
+  },
+  "chime": {
+    "file": "pixel-chime.wav",
+    "type": "audio/wav",
+    "preview": {
+      "file": "pixel-chime.preview.mp3",
+      "type": "audio/mpeg",
+      "kind": "audio",
+      "note": "Nghe thử 2 trong 4 âm báo · bản gốc dài 0:08"
+    },
+    "poster": null
+  },
+  "sunrise": {
+    "file": "binh-minh-tren-nui.png",
+    "type": "image/png",
+    "preview": {
+      "file": "binh-minh-tren-nui.preview.jpg",
+      "type": "image/jpeg",
+      "kind": "image",
+      "note": "Ảnh thu nhỏ có watermark · bản gốc 1600×1000"
+    },
+    "poster": null
+  },
+  "oldquarter": {
+    "file": "pho-co-len-den.png",
+    "type": "image/png",
+    "preview": {
+      "file": "pho-co-len-den.preview.jpg",
+      "type": "image/jpeg",
+      "kind": "image",
+      "note": "Ảnh thu nhỏ có watermark · bản gốc 1600×1000"
+    },
+    "poster": null
+  },
+  "lesson": {
+    "file": "blockchain-bai-1-so-cai-phan-tan.mp4",
+    "type": "video/mp4",
+    "preview": {
+      "file": "blockchain-bai-1-so-cai-phan-tan.preview.mp4",
+      "type": "video/mp4",
+      "kind": "video",
+      "note": "Xem thử 12 giây đầu, độ phân giải thấp · bản gốc dài 0:44"
+    },
+    "poster": "blockchain-bai-1-so-cai-phan-tan.poster.jpg"
+  }
+}
